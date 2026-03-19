@@ -1,0 +1,14 @@
+{
+    "labels.status.new_connection"          : "Attempting to establish a new connection...",
+    "labels.status.error"                   : "An error occurred",
+    "labels.status.establishing_connection" : "Establishing connection...",
+    "labels.status.disconnected"            : "Connection lost",
+    "labels.status.connection_error"        : "Connection error",
+    "labels.status.checking_compatibility"  : "Checking compatibility...",
+    "errors.microphone.permission_denied"   : "Permission to access microphone was denied",
+    "errors.motion.unavailable"             : "Motion sensor is unavailable",
+    "errors.motion.permission_denied"       : "Permission to access motion sensor was denied",
+    "errors.orientation.incorrect"          : "Please hold your device in landscape orientation",
+    "actions.cancel"                        : "Close",
+    "actions.exit"                          : "Quit app"
+}

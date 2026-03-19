@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+
+# Testing
+coverage/
+
+# Expo
+.expo/
+expo-env.d.ts
+
+# local env files
+.env*.local
+
+# generated native folders
+/android
+/ios
+

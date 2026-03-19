@@ -1,0 +1,105 @@
+{
+    "expo" : {
+        "name"               : "Esprint",
+        "slug"               : "esprint-app",
+        "version"            : "0.1.0",
+        "orientation"        : "portrait",
+        "icon"               : "./assets/icon.png",
+        "backgroundColor"    : "#212121",
+        "userInterfaceStyle" : "dark",
+        "newArchEnabled"     : true,
+        "plugins"            : [
+            [
+                "expo-localization",
+                {
+                    "supportedLocales" : {
+                        "android" : [
+                            "en"
+                        ],
+                        "ios"     : [
+                            "en"
+                        ]
+                    }
+                }
+            ],
+            [
+                "expo-navigation-bar",
+                {
+                    "position" : "relative"
+                }
+            ],
+            [
+                "expo-screen-orientation",
+                {
+                    "initialOrientation" : "PORTRAIT_DOWN"
+                }
+            ],
+            [
+                "expo-sensors",
+                {
+                    "motionPermission" : "Allow $(PRODUCT_NAME) to access your device motion sensors"
+                }
+            ],
+            "expo-system-ui",
+            [
+                "@sentry/react-native/expo",
+                {
+                    "url"          : "https://sentry.io/",
+                    "project"      : "esprint-app",
+                    "organization" : "geekylifehacks"
+                }
+            ],
+            [
+                "react-native-audio-api",
+                {
+                    "iosMicrophonePermission"  : "Allow $(PRODUCT_NAME) to access the microphone",
+                    "androidPermissions"       : [
+                        "android.permission.FOREGROUND_SERVICE",
+                        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+                        "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+                        "android.permission.MODIFY_AUDIO_SETTINGS",
+                        "android.permission.RECORD_AUDIO"
+                    ],
+                    "androidForegroundService" : true,
+                    "androidFSTypes"           : [
+                        "mediaPlayback",
+                        "microphone"
+                    ]
+                }
+            ],
+            "@sentry/react-native"
+        ],
+        "splash"             : {
+            "image"           : "./assets/splash-icon.png",
+            "resizeMode"      : "contain",
+            "backgroundColor" : "#212121"
+        },
+        "ios"                : {
+            "supportsTablet"   : true,
+            "infoPlist"        : {
+                "CFBundleLocalizations" : [
+                    "en"
+                ]
+            },
+            "bundleIdentifier" : "com.geekylifehacks.esprint"
+        },
+        "android"            : {
+            "adaptiveIcon" : {
+                "foregroundImage" : "./assets/adaptive-icon.png",
+                "backgroundColor" : "#212121"
+            },
+            "permissions"  : [
+                "android.permission.HIGH_SAMPLING_RATE_SENSORS",
+                "android.permission.RECORD_AUDIO",
+                "android.permission.FOREGROUND_SERVICE",
+                "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+                "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+                "android.permission.MODIFY_AUDIO_SETTINGS"
+            ],
+            "package"      : "com.geekylifehacks.esprint"
+        },
+        "web"                : {
+            "favicon" : "./assets/favicon.png"
+        }
+    }
+}
